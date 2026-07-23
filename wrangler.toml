@@ -1,0 +1,8 @@
+name = "sast-app"
+compatibility_date = "2024-04-01"
+pages_build_output_dir = ".vercel/output/static"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sast-db"
+database_id = "570c70ea-d726-4ffa-95ee-b135c7c65b59"
