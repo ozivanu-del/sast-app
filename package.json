@@ -24,7 +24,7 @@
     "bcryptjs": "^2.4.3"
   },
   "devDependencies": {
-    "wrangler": "^3.0.0",
+    "@cloudflare/next-on-pages": "^1.0.0",
     "drizzle-kit": "^0.21.0",
     "typescript": "^5.4.0",
     "@types/node": "^20.0.0",
